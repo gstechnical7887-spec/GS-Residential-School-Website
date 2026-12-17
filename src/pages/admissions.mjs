@@ -14,7 +14,7 @@ export default {
         <div>${brief("HOW TO APPLY", "The admission process", "Applications are submitted at the school office. Ask the admissions team about class availability, dates and requirements.")}
           <ol class="steps">${admissionSteps.map(([title, description]) => `<li><h3>${title}</h3><p>${description}</p></li>`).join("")}</ol>
         </div>
-        <aside class="info-card admissions-kit"><h2>Application documents</h2><p>Download the form and review the school’s published fee structure and academic calendar.</p>
+        <aside class="info-card admissions-kit"><h2>Application documents</h2><p>Download the admission form and academic calendar.</p>
           ${documentGroup(documents.admissions)}
           ${link("Talk to Admissions", "#enquiry", "button button-blue")}
         </aside>
@@ -77,8 +77,8 @@ export default {
             "Contact the office for the checklist for your class. Previous school records and a transfer certificate may be required for transfers.",
           ),
           details(
-            "Where can I find the fee structure?",
-            "Download the published fee structure above. Monthly fees are due by the 19th, and late payments incur a charge. Contact the office for current fees and boarding charges.",
+            "Who can I contact about fees?",
+            "Contact the school office for current fees and boarding charges. Monthly fees are due by the 19th, and late payments incur a charge.",
             "fees",
           ),
           details(

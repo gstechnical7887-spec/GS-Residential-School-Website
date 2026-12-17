@@ -44,7 +44,9 @@ async function write(path, content) {
 
 await mkdir(output, { recursive: true });
 if (!options.backend) await rm(join(output, 'admissions', 'staff', 'index.html'), { force: true });
-await cp(join(root, 'assets'), join(output, 'assets'), { recursive: true });
+const outputAssets = join(output, 'assets');
+await rm(outputAssets, { recursive: true, force: true });
+await cp(join(root, 'assets'), outputAssets, { recursive: true });
 
 for (const [route, page] of Object.entries(activePages)) {
   const base = route === '404.html' ? siteUrl.pathname : baseFor(route);

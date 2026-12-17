@@ -2,9 +2,9 @@ import { documents } from "../content.mjs";
 export default {
   title: "Parent Downloads",
   description:
-    "Download the admissions form, fee structure, academic calendar and published school documents.",
+    "Download the admissions form, academic calendar and published school documents.",
   render: ({ masthead, brief, documentGroup, link }) => `
-      ${masthead("Downloads", "Parent downloads", "Find forms, calendars, fees and school documents in one place.")}
+      ${masthead("Downloads", "Parent downloads", "Find forms, calendars and school documents in one place.")}
       <section class="section"><div class="shell">${brief("FORMS & INFORMATION", "Download a document")}
         ${documentGroup(documents.admissions)}
       </div></section>

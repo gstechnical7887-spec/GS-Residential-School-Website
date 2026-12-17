@@ -116,7 +116,6 @@ export const gallery = [
 export const documents = {
   admissions: [
     ['Admission form', 'admission-form.pdf'],
-    ['Fee structure (2026–27)', 'fee-structure.pdf'],
     ['Academic calendar', 'academic-calendar.pdf'],
   ],
   certificates: [
@@ -189,7 +188,6 @@ export const legacyDocuments = {
   '2026/05/RTE-REG-BIHAR-NOC.pdf': 'recognition.pdf',
   '2026/05/BUILDING-SAFETY-CERTIFICATE.pdf': 'building-safety.pdf',
   '2026/06/FIRE-.pdf': 'fire-safety.pdf',
-  '2026/05/FEE-STRUCTURE-2026-27.pdf': 'fee-structure.pdf',
   '2026/05/ACADEMIC-CALENDAR.pdf': 'academic-calendar.pdf',
   '2026/05/SCHOOL-MANAGEMENT-COMMITTEE-SMC.pdf': 'management-committee.pdf',
   '2026/05/PARENT-TEACHER-ASSOCIATIONPTA.pdf': 'parent-teacher-association.pdf',

@@ -53,7 +53,7 @@ export default {
             [
               "download",
               "Parent Downloads",
-              "Forms, fees and calendar",
+              "Forms and calendar",
               "downloads/",
             ],
             ["home", "Hostel", "Boarding and campus visits", "hostel/"],
@@ -69,7 +69,6 @@ export default {
       <aside class="notice-strip" aria-label="School notices"><div class="shell">
         <span>${icon("calendar")} School notices</span>
         <a href="${url("assets/documents/academic-calendar.pdf")}" download>Academic calendar</a>
-        <a href="${url("assets/documents/fee-structure.pdf")}" download>Fee structure 2026–27</a>
         ${link("All notices", "notices/")}
       </div></aside>
       <section class="section welcome" id="welcome">
