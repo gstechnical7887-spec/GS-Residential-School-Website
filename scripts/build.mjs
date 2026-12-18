@@ -94,6 +94,7 @@ ${structuredData}
 <body>
 ${ui.header()}
 <main id="main">${page.render(ui, options)}</main>
+${ui.socialRail()}
 ${ui.footer()}
 </body>
 </html>
