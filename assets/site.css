@@ -1735,6 +1735,9 @@ tbody th {
   font-weight: 750;
   padding: clamp(0.65rem, 2vw, 1rem);
 }
+iframe#nl-badge-frame {
+  display: none !important;
+}
 .photo-library .gallery-item[data-category="Arts & Crafts"] .gallery-photo {
   background: var(--cream);
 }
