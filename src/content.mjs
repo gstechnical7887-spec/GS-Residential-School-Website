@@ -7,6 +7,11 @@ export const school = {
     { label: '+91 77838 10104', href: 'tel:+917783810104' },
     { label: '+91 70336 97831', href: 'tel:+917033697831' },
   ],
+  socialLinks: [
+    ['Instagram', 'https://www.instagram.com/gsrs.official?evlk=dW85NGUwZzhhaWVl'],
+    ['Facebook', 'https://www.facebook.com/share/1CevZQVYkv/'],
+    ['YouTube', 'https://youtube.com/@g.sresidentialschool?si=TSD9hNkHZfk1tGXi'],
+  ],
   maps: 'https://www.google.com/maps/search/?api=1&query=G.S.+Residential+School+Malwar+Road+Sasaram+Bihar',
   siteUrl: 'https://gsresidentialschool.in/',
   cbseRecord: 'https://saras.cbse.gov.in/SARAS/AffiliatedList/AfflicationDetails/330680',
