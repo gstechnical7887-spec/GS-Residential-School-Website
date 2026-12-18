@@ -10,7 +10,7 @@ export const school = {
   socialLinks: [
     ['Instagram', 'https://www.instagram.com/gsrs.official?evlk=dW85NGUwZzhhaWVl'],
     ['Facebook', 'https://www.facebook.com/share/1CevZQVYkv/'],
-    ['YouTube', 'https://youtube.com/@g.sresidentialschool?si=TSD9hNkHZfk1tGXi'],
+    ['YouTube', 'https://www.youtube.com/channel/UC78BWHXDD2ynQ3p8XYriduA'],
   ],
   maps: 'https://www.google.com/maps/search/?api=1&query=G.S.+Residential+School+Malwar+Road+Sasaram+Bihar',
   siteUrl: 'https://gsresidentialschool.in/',
