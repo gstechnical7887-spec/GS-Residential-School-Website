@@ -61,8 +61,13 @@ export function components(base, route) {
     link('Enquire about admission', 'admissions/#enquiry', 'button button-gold') + link('Get directions', school.maps, 'button button-outline', 'external') + '</div></div></section>';
   const nav = (links) => links.map(([label, path]) => '<a href="' + url(path) + '"' +
     (route === path ? ' aria-current="page"' : '') + '>' + label + '</a>').join('');
-  const socialLinks = () => '<nav class="social-links" aria-label="School social media">' +
-    school.socialLinks.map(([label, href]) => link(label, href, 'social-link', 'external')).join('') + '</nav>';
+  const socialRail = () => '<nav class="social-rail" aria-label="School social media">' +
+    school.socialLinks.map(([label, href]) => {
+      const platform = label.toLowerCase();
+      return '<a class="social-rail-link social-rail-' + platform + '" href="' + escape(href) +
+        '" aria-label="' + escape(label) + '" title="' + escape(label) + '"><img src="' +
+        url('assets/icons/' + platform + '.svg') + '" alt="" width="22" height="22"></a>';
+    }).join('') + '</nav>';
   const header = () => '<a class="skip" href="#main">Skip to content</a><div class="utility"><div class="shell utility-inner">' +
     '<a href="' + school.maps + '">' + icon('pin') + 'Malwar Road, Sasaram, Bihar</a><div class="utility-links">' +
     '<a href="' + school.phones[0].href + '">' + icon('phone') + school.phones[0].label + '</a>' +
@@ -73,7 +78,7 @@ export function components(base, route) {
     link('Enquire Now', 'admissions/#enquiry', 'button button-blue mobile-enquire', 'external') + '</nav>' +
     link('Enquire Now', 'admissions/#enquiry', 'button button-blue desktop-enquire', 'external') + '</div></header>';
   const footer = () => '<footer class="footer"><div class="shell"><div class="footer-grid"><div class="footer-brand">' + brand() +
-    '<p>Day-cum-residential, co-educational school in Sasaram, Rohtas.</p>' + socialLinks() + '</div>' +
+    '<p>Day-cum-residential, co-educational school in Sasaram, Rohtas.</p></div>' +
     '<div><h2>Explore</h2>' + nav(navigation.slice(1, -1)) + '</div><div><h2>Parent resources</h2>' +
     nav([['Downloads', 'downloads/'], ['Transfer Certificate', 'tc/'], ['Mandatory Public Disclosure', 'mandatory-public-disclosure/'], ['Admission form', 'assets/documents/' + documents.admissions[0][1]]]) + '</div>' +
     '<div><h2>Contact</h2><address>' + school.address + '</address>' +
@@ -83,5 +88,5 @@ export function components(base, route) {
   const lightbox = () => '<dialog class="lightbox" aria-label="Photo viewer"><div class="lightbox-inner"><button type="button" data-close aria-label="Close viewer">' + icon('close') +
     '</button><img alt=""><div class="lightbox-controls"><button type="button" data-previous aria-label="Previous photo">' + icon('arrow') +
     '</button><p aria-live="polite"></p><button type="button" data-next aria-label="Next photo">' + icon('arrow') + '</button></div></div></dialog>';
-  return { url, link, photo, documentLink, documentGroup, brief, masthead, accordion, galleryGrid, visit, header, footer, lightbox, socialLinks };
+  return { url, link, photo, documentLink, documentGroup, brief, masthead, accordion, galleryGrid, visit, header, footer, lightbox, socialRail };
 }
